@@ -8,4 +8,4 @@
 * [Requirements](https://github.com/hazerb/chatter/wiki/Project-Requirements)
 
 ## Project Plan
-* [Requirements](https://github.com/hazerb/chatter/wiki/Project-Requirements)
+* [Project Plan](https://github.com/hazerb/chatter/wiki/Project-Plan)
