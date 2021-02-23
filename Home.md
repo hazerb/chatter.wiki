@@ -5,7 +5,7 @@
 * This is a Twitter like web application project. I'm developing it as a hobby. <br/><br/>
 
 ## Project Requirements
-* [Requirements]()
+* [Requirements](https://github.com/hazerb/chatter/wiki/Project-Requirements)
 
 ## Project Plan
-* [Requirements]()
+* [Requirements](https://github.com/hazerb/chatter/wiki/Project-Requirements)
