@@ -8,39 +8,41 @@
     - **1.1.1.2** Users shall validate the email address for completing the registration phase.
 
 - **1.1.2** Users shall login by email and password provided.
-- **1.1.3** Users shall be able to reset their passwords through their associated email. 
-- **1.1.4** Users shall be able to search users and chat topics
-- **1.1.5** Users shall be able to view profile pages of people
-- **1.1.6** Users shall be able to like or dislike twits in the chat
-- **1.1.7** Users shall not be able to delete twits
-- **1.1.8** Users shall be able to log out from his account.
-- **1.1.9** Users shall be able to delete his account.
-- **1.1.10** Users shall be able create new chat with a topic
+- **1.1.5** Users shall be able to twit about anything and create topic.
+- **1.1.3** Users shall be able to search users and topics
+- **1.1.4** Users shall be able to view profile pages of people and twits of them
+- **1.1.5** Users shall be able to like or dislike twits
+- **1.1.6** Users shall be able to follow or unfollow other users
+- **1.1.6** Users shall be able to delete twits
+- **1.1.7** Users shall be able to log out from his account.
+- **1.1.8** Users shall be able to delete his account.
 
 - #### **1.1.11 Profile Page**
 
     - **1.1.11.1** Users shall be able to see likes that are made by other users. 
     - **1.1.11.2** Users shall be able to see their twits.
+    - **1.1.11.3** Users shall be able to see notifications
 
-- #### **1.1.12 Chat Page**
 
-    - **1.1.12.1** Users shall be able to twit in the a chat
-    - **1.1.12.2** User shall be able to delete twit in the chat
-    - **1.1.12.3** Users shall be able to see popular chats
+- #### **1.1.12 Twit Page**
+
+    - **1.1.12.1** Users shall be able to twit.
+    - **1.1.12.2** User shall be able to delete twit.
+    - **1.1.12.3** Users shall be able to see popular topics.
 
 - #### **1.1.13 Search Page**
 
-    - **1.1.13.1** Users shall be able to search other users and chat topics.
+    - **1.1.13.1** Users shall be able to search other users and topics.
 
 - ### **1.2 System Requirements**
 
-  - #### **1.2.1 Search & Recommendation**
+  - #### **1.2.1 Search**
 
     - **1.2.1.1** System shall support basic search of the available content.
 
   - #### **1.2.2 Homepage**                                                                          
 
-    - **1.2.2.1** System shall provide a homepage for each user, showcasing all and popular chats
+    - **1.2.2.1** System shall provide a homepage for each user, showcasing twits of followed people and popular topics.
 
   - #### **1.2.3 Profile Page**                                                                          
 
